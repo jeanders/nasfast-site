@@ -97,12 +97,12 @@
       <article class="card">
         <h3>Never lose an import or overwrite work</h3>
         <p class="problem">Wi-Fi drops halfway through copying a card, or two people save the same file and one version silently disappears.</p>
-        <p>Copies pick up where they stopped. If someone else changed a file, you keep both versions instead of losing one.</p>
+        <p>Copies pick up where they stopped. If someone else changed a file, you keep both versions instead of losing one. Deleted or replaced files stay on the NAS for 30 days.</p>
       </article>
       <article class="card">
         <h3>Everything stays in Finder</h3>
         <p class="problem">New tools usually mean a new app to learn and a new place your files live.</p>
-        <p>Your NAS shows up in Finder's sidebar like any other drive, using almost no space on your Mac until you open something. Windows support is in preview.</p>
+        <p>Your NAS shows up in Finder's sidebar like any other drive, using almost no space on your Mac until you open something. RAW files from Sony, Nikon, Fujifilm and older Canon cameras, and DNGs, show their thumbnails right away, without being downloaded. Windows support is in preview.</p>
       </article>
       <article class="card">
         <h3>Know why something is slow</h3>
@@ -166,7 +166,7 @@
       </svg>
     </figure>
     <ol class="steps">
-      <li><strong>Install the companion on the NAS.</strong> It runs as an ordinary, unprivileged service and reads the folders you choose. Your files stay in their normal folders, in their normal formats.</li>
+      <li><strong>Install the companion on the NAS.</strong> It runs under a regular NAS account, never as root, and reads the folders you choose. Your files stay in their normal folders, in their normal formats.</li>
       <li><strong>Claim it from your computer.</strong> On first start the NAS shows a short setup phrase. Type it into the NasFast app on the same local network and that computer becomes the owner.</li>
       <li><strong>Invite your other devices.</strong> Each device gets its own certificate from your NAS. Revoke a lost laptop and it's locked out.</li>
       <li><strong>Open your shares in Finder.</strong> NasFast picks the fastest working route on its own: the local network at home, your public address or Tailscale when you're away.</li>
@@ -187,7 +187,6 @@
       <ul class="checks">
         <li>The companion never runs as root. On Synology, a small separate helper asks DSM for each permission decision.</li>
         <li>Permission changes on the NAS apply within 30 seconds. Revoking a device or a person applies to the very next request.</li>
-        <li>Revoking a device or a person takes effect immediately.</li>
         <li>No telemetry. Diagnostics bundles are created only when you ask, with names and addresses removed.</li>
       </ul>
     </div>
@@ -206,6 +205,7 @@
           <tr><td>Large file copied in Finder</td><td>1.1 GB in about 10 seconds</td></tr>
           <tr><td>Folder listing with Synology permission checks</td><td>13 folders in 0.18 s, down from 0.65 s after batching the checks</td></tr>
           <tr><td>Concurrent random reads</td><td>Much faster than macOS's SMB client in a synthetic test; still to be confirmed with real applications</td></tr>
+          <tr><td>Partial reads of RAW files, as Lightroom does</td><td>NAS starts answering in 2–8 ms, down from 155–376 ms</td></tr>
         </tbody>
       </table>
     </div>
@@ -217,8 +217,8 @@
     <h2>Project status</h2>
     <p class="section-lede">NasFast is an early pilot built around one photographer's real workflow. It works day to day on one Synology NAS, but it isn't ready for anyone else's originals yet.</p>
     <div class="grid three status">
-      <div><h3>Working</h3><ul><li>Mac app and Finder integration</li><li>Offline projects</li><li>Safe editing and resumable uploads</li><li>DSM account permissions</li><li>Remote access over your own router</li></ul></div>
-      <div><h3>In progress</h3><ul><li>Windows Explorer client (preview)</li><li>Validation on more Synology models</li><li>Installer and automatic start on the NAS</li><li>Sleep, network-change and restart testing</li></ul></div>
+      <div><h3>Working</h3><ul><li>Mac app and Finder integration</li><li>Offline projects</li><li>Safe editing and resumable uploads</li><li>DSM account permissions</li><li>Remote access over your own router</li><li>Automatic start when the NAS boots</li></ul></div>
+      <div><h3>In progress</h3><ul><li>Windows Explorer client (preview)</li><li>Validation on more Synology models</li><li>Support for UGREEN NAS (UGOS)</li><li>Installer on the NAS</li><li>Sleep, network-change and restart testing</li></ul></div>
       <div><h3>Not planned</h3><ul><li>Replacing your backups</li><li>Hosting Lightroom Classic catalogs or other app databases over the network</li><li>Storing your files in someone else's cloud</li></ul></div>
     </div>
   </div>
