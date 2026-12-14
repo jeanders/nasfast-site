@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>NasFast</title>
-<meta name="description" content="NasFast puts the NAS you already own in Finder and Explorer: fast browsing, offline projects, resumable ingest and secure remote access, with your originals staying on the NAS.">
+<meta name="description" content="NasFast puts your Synology NAS in Finder: folders that open in milliseconds, files that download only when you open them, safe saves, deleted files kept for 30 days, and direct remote access through your own router.">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
@@ -15,9 +15,10 @@
     <a class="brand" href="#"><img src="icon.svg" alt="" width="28" height="28"> NasFast</a>
     <nav aria-label="Sections">
       <a href="#benefits">Benefits</a>
-      <a href="#features">Features</a>
+      <a href="#remote">Remote access</a>
       <a href="#how">How it works</a>
       <a href="#security">Security</a>
+      <a href="#measured">Measured</a>
       <a href="#status">Status</a>
     </nav>
   </div>
@@ -30,16 +31,16 @@
     <h1>Work from your NAS like it's a drive in your Mac.</h1>
     <p class="lede">You bought a NAS to keep your work safe. Then every folder takes ages to open, the files stay behind when you leave the studio, and getting to them from anywhere else is a chore. NasFast fixes that, without moving your originals or paying for cloud storage.</p>
     <ul class="promise">
-      <li>Folders open instantly</li>
-      <li>Projects go offline with you</li>
-      <li>Your files, from anywhere</li>
-      <li>No subscription, no cloud copy</li>
+      <li>Folders open in milliseconds</li>
+      <li>Files download only when you open them</li>
+      <li>Deleted files kept for 30 days</li>
+      <li>Your files from anywhere, through your own router</li>
     </ul>
     <p class="cta">
       <a class="button" href="#benefits">See what it fixes</a>
-      <a class="button ghost" href="#status">Project status</a>
+      <a class="button ghost" href="#remote">Remote access</a>
     </p>
-    <p class="note">Early pilot. Not yet available for download.</p>
+    <p class="note">Early pilot on Synology. Not yet available for download. UGREEN support is planned.</p>
 
     <figure class="shot">
       <div class="mac-window" role="img" aria-label="Illustration of a Finder window showing a NasFast share in the sidebar, with project folders marked as available offline or stored on the NAS.">
@@ -81,28 +82,38 @@
     <div class="grid two benefits">
       <article class="card">
         <h3>Stop waiting for folders to load</h3>
-        <p class="problem">A folder with a few thousand RAW files can take a long time to appear, every single time you open it.</p>
-        <p>NasFast remembers what's on your NAS, so folders you've been to open right away, and new files show up as soon as they land.</p>
+        <p class="problem">Through the Mac's built-in file sharing, a folder of RAW files can take seconds to appear the first time you open it.</p>
+        <p>NasFast lists folders straight from the NAS. Opening a 112-file folder for the first time took 18–48 ms, against 2.2 seconds over SMB on the same NAS. New files show up as soon as they land.</p>
+      </article>
+      <article class="card">
+        <h3>Your whole archive, without filling your Mac</h3>
+        <p class="problem">Syncing a multi-terabyte archive to a laptop isn't possible, and copying folders back and forth gets out of hand.</p>
+        <p>Every file shows in Finder but downloads only when you open it. Set a limit for downloaded files (10 to 100 GB, or leave it to macOS) and the ones you haven't used for longest are removed first. They stay on the NAS, and Remove Download in Finder works too.</p>
       </article>
       <article class="card">
         <h3>Take a shoot with you</h3>
         <p class="problem">On a plane, at a client's or anywhere without a good connection, your NAS is out of reach.</p>
-        <p>Mark a project to keep offline and it's on your laptop, checked file by file, so you know it's complete before you leave.</p>
+        <p>Mark a project to keep offline and it's on your laptop, checked file by file, so you know it's complete before you leave. Offline projects never count against the download limit.</p>
       </article>
       <article class="card">
         <h3>Reach your files from anywhere</h3>
         <p class="problem">VPNs are fiddly, and cloud sync costs money every month and copies your originals to someone else's servers.</p>
-        <p>Connect securely to your own NAS from home, a hotel or a phone hotspot. It switches between connections on its own.</p>
+        <p>Connect straight to your own NAS from a hotel, a client's office or a phone hotspot, through your own router. NasFast switches between the home network and the remote route on its own. <a href="#remote">How remote access works</a>.</p>
       </article>
       <article class="card">
-        <h3>Never lose an import or overwrite work</h3>
+        <h3>Saves and imports you can trust</h3>
         <p class="problem">Wi-Fi drops halfway through copying a card, or two people save the same file and one version silently disappears.</p>
-        <p>Copies pick up where they stopped. If someone else changed a file, you keep both versions instead of losing one. Deleted or replaced files stay on the NAS for 30 days.</p>
+        <p>Copies pick up where they stopped. If someone else changed a file, you keep both versions instead of losing one. If an upload stalls, the menu bar tells you instead of failing quietly.</p>
+      </article>
+      <article class="card">
+        <h3>Deleted by mistake? It's still there</h3>
+        <p class="problem">Delete the wrong folder, or save over the good version, and on a plain network share it's simply gone.</p>
+        <p>Files deleted or replaced through NasFast stay on the NAS for 30 days, so they can be restored from the NAS. Temporary copies an app makes and removes the same day, like the unzipped catalog Lightroom leaves while backing up, are kept for one day so they don't eat your disk.</p>
       </article>
       <article class="card">
         <h3>Everything stays in Finder</h3>
         <p class="problem">New tools usually mean a new app to learn and a new place your files live.</p>
-        <p>Your NAS shows up in Finder's sidebar like any other drive, using almost no space on your Mac until you open something. RAW files from Sony, Nikon, Fujifilm and older Canon cameras, and DNGs, show their thumbnails right away, without being downloaded. Windows support is in preview.</p>
+        <p>Your NAS shows up in Finder's sidebar like any other drive, and works with Lightroom, Photoshop and anything else that opens files. RAW files from Sony, Nikon, Fujifilm and older Canon cameras, and DNGs, show their thumbnails right away, without being downloaded.</p>
       </article>
       <article class="card">
         <h3>Know why something is slow</h3>
@@ -138,87 +149,130 @@
   </div>
 </section>
 
-<section id="features">
+<section id="remote">
+  <div class="wrap">
+    <h2>Remote access, through your own router</h2>
+    <p class="section-lede">Away from home, NasFast connects straight to your NAS over the internet. There's no NasFast account, relay server or subscription in between: files travel directly between your computer and your NAS, encrypted the whole way.</p>
+    <div class="grid two">
+      <div>
+        <h3>What you set up, once</h3>
+        <ol class="steps">
+          <li><strong>Give the NAS a fixed address</strong> on your router, so it keeps the same local address.</li>
+          <li><strong>Forward one port.</strong> Point a single TCP port on the router at NasFast's remote port on the NAS. Leave DSM, SMB and everything else closed to the internet.</li>
+          <li><strong>Use a DDNS name.</strong> A free name from Synology or your router follows your home address when your internet provider changes it.</li>
+          <li><strong>Tell NasFast the name and port</strong> while your Mac is at home, then check it from a phone hotspot.</li>
+        </ol>
+      </div>
+      <div>
+        <h3>What happens after that</h3>
+        <ul class="checks">
+          <li>At home, the Mac uses the local network first. Away, it reconnects through your DDNS name on its own, and keeps working when your home address changes.</li>
+          <li>Works over IPv4 with a port forward, and over IPv6 where your provider offers it. Browsing and opening files in Finder over a phone hotspot has been checked on both.</li>
+          <li>The internet-facing port turns away anything that doesn't present an enrolled device certificate. No public certificate or extra login page is needed.</li>
+          <li>New devices can only be added on the home network, so the open port can't be used to join.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="table-wrap remote-options">
+      <table>
+        <thead><tr><th>Connection choice</th><th>Good for</th><th>State</th></tr></thead>
+        <tbody>
+          <tr><td>Router port forward and DDNS name</td><td>Most home and studio connections. One forwarded port, no extra software.</td><td><span class="st ok">Available</span></td></tr>
+          <tr><td>Tailscale</td><td>Connections where port forwarding isn't possible, such as providers that share one public address between customers. Uses the Tailscale app on the NAS and the Mac; no router change.</td><td><span class="st sync">Built, in testing</span></td></tr>
+          <tr><td>Automatic router setup</td><td>Routers that support PCP or NAT-PMP. NasFast asks the router for the port itself and removes it when switched off.</td><td><span class="st sync">Built, in testing</span></td></tr>
+          <tr><td>An existing private network or VPN</td><td>Studios that already run one. Enter the NAS's address on that network.</td><td><span class="st ok">Available</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="fine">Remote speed depends mostly on your home connection's upload rate. If your provider puts you behind carrier-grade NAT, a home port forward can't work over IPv4; use IPv6, Tailscale or an existing private network instead.</p>
+  </div>
+</section>
+
+<section id="features" class="band">
   <div class="wrap">
     <h2>Built around what you already have</h2>
     <div class="grid three features">
       <div><h3>Your NAS, your folders</h3><p>Files stay in their normal folders and formats, and still work over SMB. Nothing is converted or locked in.</p></div>
-      <div><h3>Your existing accounts</h3><p>On Synology, people sign in with their DSM accounts and see exactly the folders they're allowed to.</p></div>
-      <div><h3>Your own network</h3><p>Remote access uses your router or a private network like Tailscale. No vendor account, relay or subscription.</p></div>
+      <div><h3>Your existing accounts</h3><p>On Synology, each person's access follows their DSM account, so they see exactly the folders they're allowed to.</p></div>
+      <div><h3>Your own network</h3><p>Remote access uses your router or a private network you already run. No vendor account, relay or subscription.</p></div>
     </div>
   </div>
 </section>
 
-<section id="how" class="band">
+<section id="how">
   <div class="wrap">
     <h2>How it works</h2>
-    <p class="section-lede">A small companion server runs on your NAS next to your existing folders. Your computers talk to it over mutually authenticated HTTPS.</p>
+    <p class="section-lede">A small companion server runs on your NAS next to your existing folders. Your computers talk to it over mutually authenticated HTTPS, at home or away.</p>
     <figure class="diagram">
       <svg viewBox="0 0 760 250" role="img" aria-labelledby="diagram-title">
         <title id="diagram-title">Mac and Windows clients connect over mutual TLS to the NasFast companion on the NAS, which serves the existing shared folders.</title>
-        <g class="box"><rect x="10" y="30" width="190" height="80" rx="12"/><text x="105" y="65">Mac</text><text class="sub" x="105" y="88">Finder · offline cache</text></g>
+        <g class="box"><rect x="10" y="30" width="190" height="80" rx="12"/><text x="105" y="65">Mac</text><text class="sub" x="105" y="88">Finder · on-demand files</text></g>
         <g class="box"><rect x="10" y="140" width="190" height="80" rx="12"/><text x="105" y="175">Windows (preview)</text><text class="sub" x="105" y="198">Explorer · offline cache</text></g>
         <g class="link"><path d="M200 70 C 270 70, 270 125, 310 125"/><path d="M200 180 C 270 180, 270 125, 310 125"/></g>
         <text class="label" x="262" y="56">mutual TLS</text>
         <g class="box accent"><rect x="310" y="80" width="235" height="90" rx="12"/><text x="427" y="118">NasFast companion</text><text class="sub" x="427" y="142">catalog · permissions · live updates</text></g>
         <g class="link"><path d="M545 125 L 560 125"/></g>
-        <g class="box store"><rect x="560" y="60" width="190" height="130" rx="12"/><text x="655" y="100">Your NAS shares</text><text class="sub" x="655" y="124">originals, untouched</text><text class="sub" x="655" y="146">still work over SMB</text></g>
+        <g class="box store"><rect x="560" y="60" width="190" height="130" rx="12"/><text x="655" y="100">Your NAS shares</text><text class="sub" x="655" y="124">originals stay here</text><text class="sub" x="655" y="146">still work over SMB</text></g>
       </svg>
     </figure>
     <ol class="steps">
-      <li><strong>Install the companion on the NAS.</strong> It runs under a regular NAS account, never as root, and reads the folders you choose. Your files stay in their normal folders, in their normal formats.</li>
-      <li><strong>Claim it from your computer.</strong> On first start the NAS shows a short setup phrase. Type it into the NasFast app on the same local network and that computer becomes the owner.</li>
-      <li><strong>Invite your other devices.</strong> Each device gets its own certificate from your NAS. Revoke a lost laptop and it's locked out.</li>
-      <li><strong>Open your shares in Finder.</strong> NasFast picks the fastest working route on its own: the local network at home, your public address or Tailscale when you're away.</li>
+      <li><strong>Install the companion on the NAS.</strong> It reads the folders you choose and starts on its own when the NAS boots. Your files stay in their normal folders, in their normal formats.</li>
+      <li><strong>Claim it from your computer.</strong> On first start the NAS shows a short setup phrase. Type it into the NasFast app on the same local network to take charge of that NAS.</li>
+      <li><strong>Add your other devices.</strong> Each device gets its own certificate from your NAS. Remove a lost laptop and it's locked out on its next request.</li>
+      <li><strong>Open your shares in Finder.</strong> NasFast picks the fastest working route on its own: the local network at home, your DDNS name or private network when you're away.</li>
     </ol>
   </div>
 </section>
 
-<section id="security">
+<section id="security" class="band">
   <div class="wrap">
     <h2>Security without a cloud in the middle</h2>
     <div class="grid two">
       <ul class="checks">
         <li>Each NAS is its own certificate authority. Nothing is shared with us or any other service.</li>
         <li>Every connection uses TLS with a device certificate, and the app checks the NAS's exact certificate fingerprint.</li>
-        <li>New devices can only be enrolled from your local network, with a one-time phrase.</li>
+        <li>New devices can only be added from your local network, with a one-time phrase.</li>
         <li>The internet-facing port refuses any connection that doesn't present an enrolled device certificate.</li>
       </ul>
       <ul class="checks">
         <li>The companion never runs as root. On Synology, a small separate helper asks DSM for each permission decision.</li>
-        <li>Permission changes on the NAS apply within 30 seconds. Revoking a device or a person applies to the very next request.</li>
+        <li>Permission changes on the NAS apply within 30 seconds. Removing a device or a person applies to the very next request.</li>
         <li>No telemetry. Diagnostics bundles are created only when you ask, with names and addresses removed.</li>
       </ul>
     </div>
   </div>
 </section>
 
-<section class="band">
+<section id="measured">
   <div class="wrap">
     <h2>Measured, not promised</h2>
-    <p class="section-lede">Results from a Synology DS218play, a low-end four-core ARM model with 1 GB of RAM, on wired gigabit Ethernet. We publish numbers by workload rather than claiming a blanket speed-up.</p>
+    <p class="section-lede">Results from a Synology DS218play, a low-end four-core ARM model with 1 GB of RAM, on wired gigabit Ethernet unless noted. Numbers are published by workload rather than as a blanket speed-up.</p>
     <div class="table-wrap">
       <table>
         <thead><tr><th>Workload</th><th>Result</th></tr></thead>
         <tbody>
-          <tr><td>Large sequential copy</td><td>About the same as SMB (2–9% faster), both near gigabit line rate</td></tr>
-          <tr><td>Large file copied in Finder</td><td>1.1 GB in about 10 seconds</td></tr>
+          <tr><td>Opening a 112-file folder for the first time</td><td>18–48 ms, against 2.2 s through the Mac's SMB client</td></tr>
+          <tr><td>Finder copy of 0.9–1.2 GB Photoshop files</td><td>About 83 MB/s, 8–14% faster than SMB on the same files</td></tr>
+          <tr><td>Large sequential read</td><td>Near gigabit line rate, 2–9% faster than SMB</td></tr>
+          <tr><td>Reading a RAW file start to finish over Wi-Fi</td><td>11–12.5 MB/s, up from 1 MB/s after adding read-ahead</td></tr>
+          <tr><td>Lightroom building previews of Sony RAW files over Wi-Fi</td><td>6 requests and about 0.8 s of fetching per file, down from 24 requests and about 5 s</td></tr>
           <tr><td>Folder listing with Synology permission checks</td><td>13 folders in 0.18 s, down from 0.65 s after batching the checks</td></tr>
-          <tr><td>Concurrent random reads</td><td>Much faster than macOS's SMB client in a synthetic test; still to be confirmed with real applications</td></tr>
-          <tr><td>Partial reads of RAW files, as Lightroom does</td><td>NAS starts answering in 2–8 ms, down from 155–376 ms</td></tr>
+          <tr><td>Concurrent random reads</td><td>Much faster than the Mac's SMB client in a synthetic test; still to be confirmed with real applications</td></tr>
         </tbody>
       </table>
     </div>
+    <p class="fine">The trade-off: NasFast encrypts every byte, so it uses several times more NAS processor time than unencrypted SMB for the same transfer. On this model that's about half the processor at full gigabit speed.</p>
   </div>
 </section>
 
-<section id="status">
+<section id="status" class="band">
   <div class="wrap">
     <h2>Project status</h2>
-    <p class="section-lede">NasFast is an early pilot built around one photographer's real workflow. It works day to day on one Synology NAS, but it isn't ready for anyone else's originals yet.</p>
-    <div class="grid three status">
-      <div><h3>Working</h3><ul><li>Mac app and Finder integration</li><li>Offline projects</li><li>Safe editing and resumable uploads</li><li>DSM account permissions</li><li>Remote access over your own router</li><li>Automatic start when the NAS boots</li></ul></div>
-      <div><h3>In progress</h3><ul><li>Windows Explorer client (preview)</li><li>Validation on more Synology models</li><li>Support for UGREEN NAS (UGOS)</li><li>Installer on the NAS</li><li>Sleep, network-change and restart testing</li></ul></div>
+    <p class="section-lede">NasFast is in an early pilot. It's in daily use for photography work on a Synology NAS, but it isn't available for download yet and isn't ready for other people's originals.</p>
+    <div class="grid two status">
+      <div><h3>Working today</h3><ul><li>Mac app and Finder integration</li><li>On-demand downloads with a download limit</li><li>Offline projects</li><li>Safe editing, resumable uploads and conflict copies</li><li>Deleted and replaced files kept for 30 days</li><li>DSM account permissions</li><li>Remote access with a port forward and DDNS name</li><li>Automatic start when the NAS boots</li></ul></div>
+      <div><h3>Built, being tested</h3><ul><li>A setup and administration page on the NAS, where every NAS user adds their own devices</li><li>Tailscale and automatic router setup for remote access</li><li>Windows Explorer client (preview)</li></ul></div>
+      <div><h3>Planned</h3><ul><li>Support for UGREEN NAS (UGOS), on equal terms with Synology</li><li>An installer from Synology's Package Center, with updates</li><li>A signed Mac app for any Mac</li><li>Restoring deleted files from the app</li><li>Validation on more Synology models</li></ul></div>
       <div><h3>Not planned</h3><ul><li>Replacing your backups</li><li>Hosting Lightroom Classic catalogs or other app databases over the network</li><li>Storing your files in someone else's cloud</li></ul></div>
     </div>
   </div>
@@ -227,7 +281,7 @@
 
 <footer>
   <div class="wrap">
-    <p>NasFast is an independent project and isn't affiliated with Synology, Apple or Microsoft.</p>
+    <p>NasFast is an independent project and isn't affiliated with Synology, UGREEN, Tailscale, Apple or Microsoft.</p>
   </div>
 </footer>
 </body>
